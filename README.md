@@ -33,4 +33,5 @@
 2\. Разберите примеры в examples.md
 
 3\. Проверьте себя по questions.md
+Проверка Pull Request
 
